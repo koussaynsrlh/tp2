@@ -1,0 +1,23 @@
+
+
+<table border="1">
+    <tr>
+        <th>idModule</th>
+        <th>Nom</th>
+        <th>Enseignant</th>
+        <th>Nombre d'heures</th>
+        <th>Date</th>
+        <th>Affectation</th>
+    </tr>
+
+    {% for m in listeModules %}
+        <tr>
+            <td>{{ m.id }}</td>
+            <td>{{ m.nom }}</td>
+            <td>{{ m.enseignant }}</td>
+            <td>{{ m.nbrHeures }}</td>
+            <td>{{ m.date }}</td>
+            <td><a href="{{ path('Affectation') }}">Affectation</a></td>
+        </tr>
+    {% endfor %}
+</table>
